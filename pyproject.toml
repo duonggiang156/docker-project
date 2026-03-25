@@ -1,0 +1,15 @@
+[project]
+name = "docker-project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "envyaml>=1.10.211231",
+    "fastapi>=0.135.2",
+    "loguru>=0.7.3",
+    "openai>=2.29.0",
+    "pydantic>=2.12.5",
+    "requests>=2.32.5",
+    "uvicorn>=0.42.0",
+]

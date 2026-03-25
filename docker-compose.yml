@@ -1,0 +1,12 @@
+services:
+  chatbot:
+    build: .
+    container_name: chatbot
+    stdin_open: true
+    tty: true
+    environment:
+      - PYTHONIOENCODING=utf-8
+      - LANG=C.UTF-8
+      - LC_ALL=C.UTF-8
+    volumes:
+      - .:/app
